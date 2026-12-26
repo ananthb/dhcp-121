@@ -3,19 +3,15 @@
 Calculate values for the Classless Static Route Option for
 Dynamic Host Configuration Protocol (DHCP) version 4.
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ananthb/dhcp-121)
+[Open the calculator](https://ananthb.github.io/dhcp-121/).
 
 ## Build
 
-Install [Elm](https://elm-lang.org/).
-Run `elm make` to build the project.
+Install Node.js 22 and build the calculator.
 
 ```console
-$ elm make src/Main.elm --output=public/app.js
-Success! Compiled 1 module.
-
-    Main ─> public/app.js
-
+npm ci
+npm run build
 ```
 
-Serve the `public` directory using a web server.
+Serve the `public` directory using a web server. GitHub Actions publishes it to GitHub Pages on pushes to `main`.
