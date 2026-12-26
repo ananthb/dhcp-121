@@ -277,7 +277,7 @@ updateOption121 key routes =
     in
     case Array.foldl calc (Just "") routes of
         Just opt ->
-            ( Just opt, Nav.pushUrl key opt )
+            ( Just opt, Nav.pushUrl key ("#" ++ opt) )
 
         Nothing ->
             ( Nothing, Cmd.none )
